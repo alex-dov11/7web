@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея изображений</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <h1 class="text-center mb-4">Галерея изображений</h1>
+                
+                <div class="gallery-wrapper">
+                    <button class="arrow-btn arrow-left" id="prevBtn" aria-label="Предыдущее изображение">
+                        <span class="arrow-icon">‹</span>
+                    </button>
+                    
+                    <div class="gallery-container">
+                        <div class="gallery-track" id="galleryTrack">
+                            <div class="gallery-item">
+                                <img src="https://yt3.googleusercontent.com/ytc/AIdro_nuNLZkuFYZLUGObZQNtVLUxJEcoIe7bH2ryforDucbwp4=s900-c-k-c0x00ffffff-no-rj" alt="Изображение 1">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Symbole_Lille_2.svg/800px-Symbole_Lille_2.svg.png" alt="Изображение 2">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Number_3_in_yellow_rounded_square.svg/2048px-Number_3_in_yellow_rounded_square.svg.png" alt="Изображение 3">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Madrid-MetroLinea4.svg/1024px-Madrid-MetroLinea4.svg.png" alt="Изображение 4">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/MtlMetro5.svg/800px-MtlMetro5.svg.png" alt="Изображение 5">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/6%27eren_logo.svg/1200px-6%27eren_logo.svg.png" alt="Изображение 6">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Moskwa_Metro_Line_7.svg/1024px-Moskwa_Metro_Line_7.svg.png" alt="Изображение 7">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="https://otdyh-v-krymu.com/img/item/6460/wide_ww2x8i3u7tegmp.jpg" alt="Изображение 8">
+                            </div>
+			<div class="gallery-item">
+                                <img src="https://avatars.mds.yandex.net/i?id=39b1e9261789db9f2c94c115a7ba8e26_l-4885483-images-thumbs&n=13" alt="Изображение 9">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="arrow-btn arrow-right" id="nextBtn" aria-label="Следующее изображение">
+                        <span class="arrow-icon">›</span>
+                    </button>
+                </div>
+                
+                <div class="pager-container text-center mt-4">
+                    <span id="pagerText">Страница 1 из 3</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="file.js" defer></script>
+</body>
+</html>
